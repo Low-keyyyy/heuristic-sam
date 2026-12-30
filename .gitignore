@@ -1,0 +1,45 @@
+# Local secrets and credentials
+.env
+.env.*
+*.env
+.netrc
+.npmrc
+secrets/
+secrets.*
+credentials*.json
+service-account*.json
+
+# Private keys and keystores
+.ssh/
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.ppk
+*.jks
+*.keystore
+
+# Datasets, checkpoints and evaluation output
+/data/
+/results/
+/checkpoints/
+*.tgz
+*.zip
+*.pt
+*.pth
+
+# Local recordings (the README uses assets/demo.webp)
+*.mp4
+*.mov
+
+# Development environment
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
